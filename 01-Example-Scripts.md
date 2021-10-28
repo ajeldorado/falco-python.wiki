@@ -5,7 +5,7 @@ Please look at files in the folder `falco-python/examples/` starting with `EXAMP
 
 # Simple Function Demonstrations
 
-To learn how some key functions work and see their outputs, please look at and run files in the folder `falco-matlab/examples/` starting with`demo_*`.
+To learn how some key functions work and see their outputs, please look at and run files in the folder `falco-python/examples/` starting with`demo_*`.
 
 
 # Roman Coronagraph Instrument Examples
