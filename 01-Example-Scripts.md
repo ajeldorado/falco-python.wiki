@@ -12,3 +12,5 @@ To learn how some key functions work and see their outputs, please look at and r
 
 Scripts to run high-order WFSC (HOWFSC) with the Roman Coronagraph Instrument (CGI) model are provided in the folder `falco-python/roman/`. These require you to download the [CGISim](https://sourceforge.net/projects/cgisim/) package and follow the Python installation instructions included therein.
 
+The paper describing all the Roman CGI coronagraph mask configurations is available [here](https://arxiv.org/abs/2108.05986). 
+
