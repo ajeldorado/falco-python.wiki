@@ -14,15 +14,19 @@
 | Dark Zone Maintenance | Y  | N |
 | Self Coherent Camera (SCC) | Y  | N |
 | Single Mode Fiber (SMF) EFC | Y  | N |
-| **Optical Model**  |  
-| Scalar Vortex | Y  | N |
-| Vortex modifications (spot, errors) | Y  | N |
-| Propagation through a single mode fiber | Y  | N |
-| Fourier basis set | Y  | N |
+| **Deformable Mirrors**  | 
 | DM actuator neighbor rule | Y  | N |
 | Tied DM Actuators (100% crosstalk) | Y  | N |
 | DM Crosstalk (0-100% crosstalk) | N  | N |
+| **Optical Model**  |  
+| Scalar Vortex | Y  | N |
+| Vortex modifications (spot, errors) | Y  | N |
+| Fourier basis set | Y  | N |
+| Propagation through a single mode fiber | Y  | N |
+| HLC occulter optimization (DM8 and DM9) | Y  | N |
+| **Wrapper Capabilities** |
+| Interfacing with PROPER full model | Y  | Y |
+| Interfacing with CGISim full model | N  | N |
 | **Other** |
 | Testbed compatibility | Y  | N |
 | Per-iteration calculation of delta DM surface statistics | Y  | N |
-| HLC occulter optimization (DM8 and DM9) | Y  | N |
