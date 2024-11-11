@@ -7,7 +7,8 @@
 | Unpaired Probing (Borde-Traub method)    | Y | N |
 | **Controllers**  |
 | Electric Field Conjugation (EFC)    |   Y      |   Y    |
-| Algorithmic Differentiation   |   N      |   Y    |
+| EFC for normalized intensity   |   Y   |   Y   |
+| Algorithmic Differentiation   |   N      |   Y*    |
 | **Estimation and Control**  |
 | Multi-star | Y | Y |
 | Implicit EFC  | Y |  N |
