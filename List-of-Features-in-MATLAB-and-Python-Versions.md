@@ -30,5 +30,6 @@
 | Interfacing with PROPER full model | Y  | Y |
 | Interfacing with CGISim full model | N  | N |
 | **Other** |
+| Parallel processing | Y  | N |
 | Testbed compatibility | Y  | N |
 | Per-iteration calculation of delta DM surface statistics | Y  | N |
